@@ -1,4 +1,4 @@
-// Educational refactor of Jason M. Perez's Gaussian-Elimination.cpp.
+// Educational Gaussian elimination with partial pivoting.
 // Pivoted RREF; augmented-row input; explicit ranks, free variables, and traces.
 #include <algorithm>
 #include <cmath>

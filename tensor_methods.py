@@ -1,4 +1,4 @@
-"""Educational CP-ALS and SVD, refactored from Jason Perez's numerical tools."""
+"""Educational CP-ALS and reduced SVD with reconstruction residuals."""
 from __future__ import annotations
 
 from dataclasses import dataclass
